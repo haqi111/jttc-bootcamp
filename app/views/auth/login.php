@@ -1,4 +1,5 @@
 <?php
+
 /** @var array $old */
 /** @var string|null $error */
 require_once __DIR__ . '/../../lib/url.php';
@@ -20,21 +21,24 @@ $loginAction = app_url('/login');
           <div>
             <label class="form-label">Username</label>
             <input type="text"
-                   name="username"
-                   value="<?= htmlspecialchars($old['username']) ?>"
-                   class="form-control"
-                   autocomplete="username">
+              name="username"
+              value="<?= htmlspecialchars($old['username']) ?>"
+              class="form-control"
+              autocomplete="username">
           </div>
           <div>
             <label class="form-label">Password</label>
             <input type="password"
-                   name="password"
-                   class="form-control"
-                   autocomplete="current-password">
+              name="password"
+              class="form-control"
+              autocomplete="current-password">
           </div>
           <button type="submit" class="btn btn-primary w-100">
             Masuk
           </button>
+          <a href="/register" class="btn btn-secondary w-100">
+            Daftar
+          </a>
         </form>
       </div>
     </div>

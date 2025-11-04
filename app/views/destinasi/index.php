@@ -1,4 +1,6 @@
-<?php /** @var array $items */ ?>
+<?php
+
+/** @var array $items */ ?>
 <ul>
   <?php foreach ($items as $d): ?>
     <li>
